@@ -6,7 +6,7 @@
 -Practicing for Track, Soccer, and Band
 
 ## My skills
-Nothing really
+Can play all brass instruments and a good coder
 
 
 ## Connect with Me
